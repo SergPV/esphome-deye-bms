@@ -1647,9 +1647,9 @@ binary_sensor:
   - platform: template
     name: "Battery Power"
     id: battery_power
-    unit_of_measurement: "W"
-    device_class: power
-    state_class: measurement
+    unit_of_measurement: 'W'
+    device_class: 'power'
+    state_class: 'measurement'
     accuracy_decimals: 0
     update_interval: 5s
     lambda: |-
