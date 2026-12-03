@@ -577,6 +577,20 @@ sensor:
     state_class: 'measurement'
     accuracy_decimals: 0
 
+  - platform: template
+    name: "Battery Power"
+    id: battery_power
+    unit_of_measurement: 'W'
+    device_class: 'power'
+    state_class: 'measurement'
+    accuracy_decimals: 0
+    update_interval: 5s
+    lambda: |-
+      if (isnan(id(battery_voltage).state) || isnan(id(battery_current).state)) {
+        return {};
+      }
+      return id(battery_voltage).state * id(battery_current).state;
+
 ###########################################################################################################
 # Pack 1: 
 ########################################################################################################### 
@@ -1643,20 +1657,6 @@ binary_sensor:
   # - platform: template
   #   name: "Pack 2 parallel finish"
   #   id: "pack_2_parallel_finish"
-
-  - platform: template
-    name: "Battery Power"
-    id: battery_power
-    unit_of_measurement: 'W'
-    device_class: 'power'
-    state_class: 'measurement'
-    accuracy_decimals: 0
-    update_interval: 5s
-    lambda: |-
-      if (isnan(id(battery_voltage).state) || isnan(id(battery_current).state)) {
-        return {};
-      }
-      return id(battery_voltage).state * id(battery_current).state;
 
 ###########################################################################################################
 # CAN Senders
