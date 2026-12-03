@@ -315,107 +315,107 @@ canbus:
 # Pack 2: Frames
 ###########################################################################################################
 
-    - can_id: 0x111
-      then:
-        - lambda: |-
-            id(pack_2_heat_mos_state).publish_state(x[7] & 0x80);
-            id(pack_2_precharge_mos_state).publish_state(x[7] & 0x40);
-            id(pack_2_discharge_mos_state).publish_state(x[7] & 0x20);
-            id(pack_2_charge_mos_state).publish_state(x[7] & 0x10);
-            id(pack_2_parallel_finish).publish_state(x[7] & 0x1);
+    # - can_id: 0x111
+    #   then:
+    #     - lambda: |-
+    #         id(pack_2_heat_mos_state).publish_state(x[7] & 0x80);
+    #         id(pack_2_precharge_mos_state).publish_state(x[7] & 0x40);
+    #         id(pack_2_discharge_mos_state).publish_state(x[7] & 0x20);
+    #         id(pack_2_charge_mos_state).publish_state(x[7] & 0x10);
+    #         id(pack_2_parallel_finish).publish_state(x[7] & 0x1);
     
-    - can_id: 0x151 
-      then:
-        - lambda: |-
-            float voltage = ((x[1] << 8) | x[0]) / 10.0;
-            id(pack_2_voltage).publish_state(voltage);
-            float current = ((x[3] << 8) | x[2]) / 10.0;
-            if(x[3] > 0x80) current = uint16_t(~((x[3] << 8) | x[2]) + 1) / -10.0;
-            id(pack_2_current).publish_state(current);
-            float soc = ((x[5] << 8) | x[4]) / 10.0;
-            id(pack_2_soc).publish_state(soc);
-            float soh = ((x[7] << 8) | x[6]) / 10.0;
-            id(pack_2_soh).publish_state(soh);
-          #  ESP_LOGI("canid 0x151:", "U : %.1f V, I %.1f A, SoC: %d %, SoH %d %", voltage, current, soc, soh );
+    # - can_id: 0x151 
+    #   then:
+    #     - lambda: |-
+    #         float voltage = ((x[1] << 8) | x[0]) / 10.0;
+    #         id(pack_2_voltage).publish_state(voltage);
+    #         float current = ((x[3] << 8) | x[2]) / 10.0;
+    #         if(x[3] > 0x80) current = uint16_t(~((x[3] << 8) | x[2]) + 1) / -10.0;
+    #         id(pack_2_current).publish_state(current);
+    #         float soc = ((x[5] << 8) | x[4]) / 10.0;
+    #         id(pack_2_soc).publish_state(soc);
+    #         float soh = ((x[7] << 8) | x[6]) / 10.0;
+    #         id(pack_2_soh).publish_state(soh);
+    #       #  ESP_LOGI("canid 0x151:", "U : %.1f V, I %.1f A, SoC: %d %, SoH %d %", voltage, current, soc, soh );
  
-    - can_id: 0x201 
-      then:
-        - lambda: |-
-            float cell_u_max = ((x[1] << 8) | x[0]) / 1000.0;
-            id(pack_2_max_cell_voltage).publish_state(cell_u_max);
-            float cell_u_min = ((x[3] << 8) | x[2]) / 1000.0;
-            id(pack_2_min_cell_voltage).publish_state(cell_u_min);
-            float temp_max = ((x[5] << 8) | x[4]) / 10.0;
-            id(pack_2_temp_max).publish_state(temp_max);
-            float temp_min = ((x[7] << 8) | x[6]) / 10.0;
-            id(pack_2_temp_min).publish_state(temp_min);  
+    # - can_id: 0x201 
+    #   then:
+    #     - lambda: |-
+    #         float cell_u_max = ((x[1] << 8) | x[0]) / 1000.0;
+    #         id(pack_2_max_cell_voltage).publish_state(cell_u_max);
+    #         float cell_u_min = ((x[3] << 8) | x[2]) / 1000.0;
+    #         id(pack_2_min_cell_voltage).publish_state(cell_u_min);
+    #         float temp_max = ((x[5] << 8) | x[4]) / 10.0;
+    #         id(pack_2_temp_max).publish_state(temp_max);
+    #         float temp_min = ((x[7] << 8) | x[6]) / 10.0;
+    #         id(pack_2_temp_min).publish_state(temp_min);  
     
-    - can_id: 0x251 
-      then:
-        - lambda: |-
-            float mosmax = ((x[1] << 8) | x[0]) / 10.0;
-            if(x[1] > 0x80) mosmax = uint16_t(~((x[1] << 8) | x[0]) + 1) / -10.0;
-            id(pack_2_mosmax).publish_state(mosmax);
-            float heatmem = (x[3] << 8) | x[2];
-            if(x[3] > 0x80) heatmem = uint16_t(~((x[3] << 8) | x[2]) + 1) / -10.0;
-            id(pack_2_heatmem).publish_state(heatmem);
-            int val3 = ((x[5] << 8) | x[4]);
-            id(pack_2_max_charge_current).publish_state(val3);
-            int val4 = ((x[7] << 8) | x[6]);
-            id(pack_2_max_discharge_current).publish_state(val4);
+    # - can_id: 0x251 
+    #   then:
+    #     - lambda: |-
+    #         float mosmax = ((x[1] << 8) | x[0]) / 10.0;
+    #         if(x[1] > 0x80) mosmax = uint16_t(~((x[1] << 8) | x[0]) + 1) / -10.0;
+    #         id(pack_2_mosmax).publish_state(mosmax);
+    #         float heatmem = (x[3] << 8) | x[2];
+    #         if(x[3] > 0x80) heatmem = uint16_t(~((x[3] << 8) | x[2]) + 1) / -10.0;
+    #         id(pack_2_heatmem).publish_state(heatmem);
+    #         int val3 = ((x[5] << 8) | x[4]);
+    #         id(pack_2_max_charge_current).publish_state(val3);
+    #         int val4 = ((x[7] << 8) | x[6]);
+    #         id(pack_2_max_discharge_current).publish_state(val4);
 
-    - can_id: 0x401
-      then:
-        - lambda: |-
-            // Process frame
-            if(x[0] == 0) id(pack_2_operation_mode).publish_state("idle");
-            if(x[0] == 1) id(pack_2_operation_mode).publish_state("charging");
-            if(x[0] == 2) id(pack_2_operation_mode).publish_state("discharging");
-            if(x[1] == 0) id(pack_2_fault_level).publish_state("no fault");
-            if(x[1] == 1) id(pack_2_fault_level).publish_state("minor fault");
-            if(x[1] == 2) id(pack_2_fault_level).publish_state("serious fault");
-            float cycles = ((x[3] << 8) | x[2]);
-            id(pack_2_cycles).publish_state(cycles);
-            id(pack_2_cell_1_balancing).publish_state(x[4] & 0x1);
-            id(pack_2_cell_2_balancing).publish_state(x[4] & 0x2);
-            id(pack_2_cell_3_balancing).publish_state(x[4] & 0x4);
-            id(pack_2_cell_4_balancing).publish_state(x[4] & 0x8);
-            id(pack_2_cell_5_balancing).publish_state(x[4] & 0x10);
-            id(pack_2_cell_6_balancing).publish_state(x[4] & 0x20);
-            id(pack_2_cell_7_balancing).publish_state(x[4] & 0x40);
-            id(pack_2_cell_8_balancing).publish_state(x[4] & 0x80);
-            id(pack_2_cell_9_balancing).publish_state(x[5] & 0x1);
-            id(pack_2_cell_10_balancing).publish_state(x[5] & 0x2);
-            id(pack_2_cell_11_balancing).publish_state(x[5] & 0x4);
-            id(pack_2_cell_12_balancing).publish_state(x[5] & 0x8);
-            id(pack_2_cell_13_balancing).publish_state(x[5] & 0x10);
-            id(pack_2_cell_14_balancing).publish_state(x[5] & 0x20);
-            id(pack_2_cell_15_balancing).publish_state(x[5] & 0x40);
-            id(pack_2_cell_16_balancing).publish_state(x[5] & 0x80);
+    # - can_id: 0x401
+    #   then:
+    #     - lambda: |-
+    #         // Process frame
+    #         if(x[0] == 0) id(pack_2_operation_mode).publish_state("idle");
+    #         if(x[0] == 1) id(pack_2_operation_mode).publish_state("charging");
+    #         if(x[0] == 2) id(pack_2_operation_mode).publish_state("discharging");
+    #         if(x[1] == 0) id(pack_2_fault_level).publish_state("no fault");
+    #         if(x[1] == 1) id(pack_2_fault_level).publish_state("minor fault");
+    #         if(x[1] == 2) id(pack_2_fault_level).publish_state("serious fault");
+    #         float cycles = ((x[3] << 8) | x[2]);
+    #         id(pack_2_cycles).publish_state(cycles);
+    #         id(pack_2_cell_1_balancing).publish_state(x[4] & 0x1);
+    #         id(pack_2_cell_2_balancing).publish_state(x[4] & 0x2);
+    #         id(pack_2_cell_3_balancing).publish_state(x[4] & 0x4);
+    #         id(pack_2_cell_4_balancing).publish_state(x[4] & 0x8);
+    #         id(pack_2_cell_5_balancing).publish_state(x[4] & 0x10);
+    #         id(pack_2_cell_6_balancing).publish_state(x[4] & 0x20);
+    #         id(pack_2_cell_7_balancing).publish_state(x[4] & 0x40);
+    #         id(pack_2_cell_8_balancing).publish_state(x[4] & 0x80);
+    #         id(pack_2_cell_9_balancing).publish_state(x[5] & 0x1);
+    #         id(pack_2_cell_10_balancing).publish_state(x[5] & 0x2);
+    #         id(pack_2_cell_11_balancing).publish_state(x[5] & 0x4);
+    #         id(pack_2_cell_12_balancing).publish_state(x[5] & 0x8);
+    #         id(pack_2_cell_13_balancing).publish_state(x[5] & 0x10);
+    #         id(pack_2_cell_14_balancing).publish_state(x[5] & 0x20);
+    #         id(pack_2_cell_15_balancing).publish_state(x[5] & 0x40);
+    #         id(pack_2_cell_16_balancing).publish_state(x[5] & 0x80);
    
-    - can_id: 0x551 
-      then:
-        - lambda: |-
-            float charged = ((x[3] << 24) | (x[2] << 16) | (x[1] << 8) | x[0]) / 1000.0;
-            id(pack_2_charged).publish_state(charged);
-            float discharged = ((x[7] << 24) | (x[6] << 16) | (x[5] << 8) | x[4]) / 1000.0;
-            id(pack_2_discharged).publish_state(discharged);
+    # - can_id: 0x551 
+    #   then:
+    #     - lambda: |-
+    #         float charged = ((x[3] << 24) | (x[2] << 16) | (x[1] << 8) | x[0]) / 1000.0;
+    #         id(pack_2_charged).publish_state(charged);
+    #         float discharged = ((x[7] << 24) | (x[6] << 16) | (x[5] << 8) | x[4]) / 1000.0;
+    #         id(pack_2_discharged).publish_state(discharged);
     
-    - can_id: 0x701 
-      then:
-        - lambda: |-
-            id(pack_2_charge_over_voltage_count).publish_state((x[1] << 8) | x[0]);
-            id(pack_2_discharge_under_voltage_count).publish_state((x[3] << 8) | x[2]);
-            id(pack_2_short_circuit_count).publish_state((x[5] << 8) | x[4]);
-            id(pack_2_mos_over_temp_count).publish_state((x[7] << 8) | x[6]); 
+    # - can_id: 0x701 
+    #   then:
+    #     - lambda: |-
+    #         id(pack_2_charge_over_voltage_count).publish_state((x[1] << 8) | x[0]);
+    #         id(pack_2_discharge_under_voltage_count).publish_state((x[3] << 8) | x[2]);
+    #         id(pack_2_short_circuit_count).publish_state((x[5] << 8) | x[4]);
+    #         id(pack_2_mos_over_temp_count).publish_state((x[7] << 8) | x[6]); 
     
-    - can_id: 0x751 
-      then:
-        - lambda: |-
-            id(pack_2_charge_over_current_count).publish_state((x[1] << 8) | x[0]);
-            id(pack_2_discharge_over_current_count).publish_state((x[3] << 8) | x[2]);
-            id(pack_2_charge_over_temp_count).publish_state((x[5] << 8) | x[4]);
-            id(pack_2_discharge_over_temp_count).publish_state((x[7] << 8) | x[6]);
+    # - can_id: 0x751 
+    #   then:
+    #     - lambda: |-
+    #         id(pack_2_charge_over_current_count).publish_state((x[1] << 8) | x[0]);
+    #         id(pack_2_discharge_over_current_count).publish_state((x[3] << 8) | x[2]);
+    #         id(pack_2_charge_over_temp_count).publish_state((x[5] << 8) | x[4]);
+    #         id(pack_2_discharge_over_temp_count).publish_state((x[7] << 8) | x[6]);
           
 sensor:
   - platform: template
