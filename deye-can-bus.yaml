@@ -920,340 +920,340 @@ sensor:
 # Pack 2: 
 ###########################################################################################################  
 
-  - platform: template
-    name: "Pack 2 counts of charge over voltage"
-    id: "pack_2_charge_over_voltage_count"
-    state_class: 'measurement'
-    accuracy_decimals: 0   
+  # - platform: template
+  #   name: "Pack 2 counts of charge over voltage"
+  #   id: "pack_2_charge_over_voltage_count"
+  #   state_class: 'measurement'
+  #   accuracy_decimals: 0   
 
-  - platform: template
-    name: "Pack 2 counts of discharge under voltage"
-    id: "pack_2_discharge_under_voltage_count"
-    state_class: 'measurement'
-    accuracy_decimals: 0
+  # - platform: template
+  #   name: "Pack 2 counts of discharge under voltage"
+  #   id: "pack_2_discharge_under_voltage_count"
+  #   state_class: 'measurement'
+  #   accuracy_decimals: 0
 
-  - platform: template
-    name: "Pack 2 counts of short circuit"
-    id: "pack_2_short_circuit_count"
-    state_class: 'measurement'
-    accuracy_decimals: 0 
+  # - platform: template
+  #   name: "Pack 2 counts of short circuit"
+  #   id: "pack_2_short_circuit_count"
+  #   state_class: 'measurement'
+  #   accuracy_decimals: 0 
   
-  - platform: template
-    name: "Pack 2 counts of mos over temp"
-    id: "pack_2_mos_over_temp_count"
-    state_class: 'measurement'
-    accuracy_decimals: 0 
+  # - platform: template
+  #   name: "Pack 2 counts of mos over temp"
+  #   id: "pack_2_mos_over_temp_count"
+  #   state_class: 'measurement'
+  #   accuracy_decimals: 0 
 
-  - platform: template
-    name: "Pack 2 counts of charge over current"
-    id: "pack_2_charge_over_current_count"
-    state_class: 'measurement'
-    accuracy_decimals: 0   
+  # - platform: template
+  #   name: "Pack 2 counts of charge over current"
+  #   id: "pack_2_charge_over_current_count"
+  #   state_class: 'measurement'
+  #   accuracy_decimals: 0   
 
-  - platform: template
-    name: "Pack 2 counts of discharge under current"
-    id: "pack_2_discharge_over_current_count"
-    state_class: 'measurement'
-    accuracy_decimals: 0 
+  # - platform: template
+  #   name: "Pack 2 counts of discharge under current"
+  #   id: "pack_2_discharge_over_current_count"
+  #   state_class: 'measurement'
+  #   accuracy_decimals: 0 
 
-  - platform: template
-    name: "Pack 2 counts of charge over temp"
-    id: "pack_2_charge_over_temp_count"
-    state_class: 'measurement'
-    accuracy_decimals: 0 
+  # - platform: template
+  #   name: "Pack 2 counts of charge over temp"
+  #   id: "pack_2_charge_over_temp_count"
+  #   state_class: 'measurement'
+  #   accuracy_decimals: 0 
   
-  - platform: template
-    name: "Pack 2 counts of discharge over temp"
-    id: "pack_2_discharge_over_temp_count"
-    state_class: 'measurement'
-    accuracy_decimals: 0
+  # - platform: template
+  #   name: "Pack 2 counts of discharge over temp"
+  #   id: "pack_2_discharge_over_temp_count"
+  #   state_class: 'measurement'
+  #   accuracy_decimals: 0
 
-  - platform: template
-    name: "Pack 2 voltage"
-    id: "pack_2_voltage"
-    unit_of_measurement: 'V'
-    device_class: 'voltage'
-    state_class: 'measurement'
-    accuracy_decimals: 2   
+  # - platform: template
+  #   name: "Pack 2 voltage"
+  #   id: "pack_2_voltage"
+  #   unit_of_measurement: 'V'
+  #   device_class: 'voltage'
+  #   state_class: 'measurement'
+  #   accuracy_decimals: 2   
 
-  - platform: template
-    name: "Pack 2 current"
-    id: "pack_2_current"
-    unit_of_measurement: 'A'
-    device_class: 'current'
-    state_class: 'measurement'
-    accuracy_decimals: 1
+  # - platform: template
+  #   name: "Pack 2 current"
+  #   id: "pack_2_current"
+  #   unit_of_measurement: 'A'
+  #   device_class: 'current'
+  #   state_class: 'measurement'
+  #   accuracy_decimals: 1
 
-  - platform: template
-    name: "Pack 2 max charge current"
-    id: "pack_2_max_charge_current"
-    unit_of_measurement: 'A'
-    device_class: 'current'
-    state_class: 'measurement'
-    accuracy_decimals: 0
+  # - platform: template
+  #   name: "Pack 2 max charge current"
+  #   id: "pack_2_max_charge_current"
+  #   unit_of_measurement: 'A'
+  #   device_class: 'current'
+  #   state_class: 'measurement'
+  #   accuracy_decimals: 0
   
-  - platform: template
-    name: "Pack 2 max discharge current"
-    id: "pack_2_max_discharge_current"
-    unit_of_measurement: 'A'
-    device_class: 'current'
-    state_class: 'measurement'
-    accuracy_decimals: 0
+  # - platform: template
+  #   name: "Pack 2 max discharge current"
+  #   id: "pack_2_max_discharge_current"
+  #   unit_of_measurement: 'A'
+  #   device_class: 'current'
+  #   state_class: 'measurement'
+  #   accuracy_decimals: 0
 
-  - platform: template
-    name: "Pack 2 SoC"
-    id: "pack_2_soc"
-    unit_of_measurement: '%'
-    device_class: 'battery'
-    state_class: 'measurement'
-    accuracy_decimals: 1
+  # - platform: template
+  #   name: "Pack 2 SoC"
+  #   id: "pack_2_soc"
+  #   unit_of_measurement: '%'
+  #   device_class: 'battery'
+  #   state_class: 'measurement'
+  #   accuracy_decimals: 1
 
-  - platform: template
-    name: "Pack 2 SoH"
-    id: "pack_2_soh"
-    unit_of_measurement: '%'
-    device_class: 'battery'
-    state_class: 'measurement'
-    accuracy_decimals: 1
+  # - platform: template
+  #   name: "Pack 2 SoH"
+  #   id: "pack_2_soh"
+  #   unit_of_measurement: '%'
+  #   device_class: 'battery'
+  #   state_class: 'measurement'
+  #   accuracy_decimals: 1
 
-  - platform: template
-    name: "Pack 2 max cell voltage"
-    id: "pack_2_max_cell_voltage"
-    unit_of_measurement: 'V'
-    device_class: 'voltage'
-    state_class: 'measurement'
-    accuracy_decimals: 3    
+  # - platform: template
+  #   name: "Pack 2 max cell voltage"
+  #   id: "pack_2_max_cell_voltage"
+  #   unit_of_measurement: 'V'
+  #   device_class: 'voltage'
+  #   state_class: 'measurement'
+  #   accuracy_decimals: 3    
 
-  - platform: template
-    name: "Pack 2 min cell voltage"
-    id: "pack_2_min_cell_voltage"
-    unit_of_measurement: 'V'
-    device_class: 'voltage'
-    state_class: 'measurement'
-    accuracy_decimals: 3 
-    on_value:
-      then:
-        - component.update: pack_2_imbalance 
+  # - platform: template
+  #   name: "Pack 2 min cell voltage"
+  #   id: "pack_2_min_cell_voltage"
+  #   unit_of_measurement: 'V'
+  #   device_class: 'voltage'
+  #   state_class: 'measurement'
+  #   accuracy_decimals: 3 
+  #   on_value:
+  #     then:
+  #       - component.update: pack_2_imbalance 
 
-  - platform: template
-    name: "Pack 2 imbalance"
-    id: "pack_2_imbalance"
-    unit_of_measurement: 'mV'
-    device_class: 'voltage'
-    state_class: 'measurement'
-    accuracy_decimals: 0 
-    lambda: |-
-      return ((id(pack_2_max_cell_voltage).state - id(pack_2_min_cell_voltage).state)) * 1000;
+  # - platform: template
+  #   name: "Pack 2 imbalance"
+  #   id: "pack_2_imbalance"
+  #   unit_of_measurement: 'mV'
+  #   device_class: 'voltage'
+  #   state_class: 'measurement'
+  #   accuracy_decimals: 0 
+  #   lambda: |-
+  #     return ((id(pack_2_max_cell_voltage).state - id(pack_2_min_cell_voltage).state)) * 1000;
 
-  - platform: template
-    name: "Pack 2 temp max"
-    id: "pack_2_temp_max"
-    unit_of_measurement: '°C'
-    device_class: 'temperature'
-    state_class: 'measurement'
-    accuracy_decimals: 1
+  # - platform: template
+  #   name: "Pack 2 temp max"
+  #   id: "pack_2_temp_max"
+  #   unit_of_measurement: '°C'
+  #   device_class: 'temperature'
+  #   state_class: 'measurement'
+  #   accuracy_decimals: 1
 
-  - platform: template
-    name: "Pack 2 temp min"
-    id: "pack_2_temp_min"
-    unit_of_measurement: '°C'
-    device_class: 'temperature'
-    state_class: 'measurement'
-    accuracy_decimals: 1
+  # - platform: template
+  #   name: "Pack 2 temp min"
+  #   id: "pack_2_temp_min"
+  #   unit_of_measurement: '°C'
+  #   device_class: 'temperature'
+  #   state_class: 'measurement'
+  #   accuracy_decimals: 1
 
-  - platform: template
-    name: "Pack 2 MosMax"
-    id: "pack_2_mosmax"
-    unit_of_measurement: '°C'
-    device_class: 'temperature'
-    state_class: 'measurement'
-    accuracy_decimals: 1
+  # - platform: template
+  #   name: "Pack 2 MosMax"
+  #   id: "pack_2_mosmax"
+  #   unit_of_measurement: '°C'
+  #   device_class: 'temperature'
+  #   state_class: 'measurement'
+  #   accuracy_decimals: 1
 
-  - platform: template
-    name: "Pack 2 HeatMem"
-    id: "pack_2_heatmem"
-    unit_of_measurement: '°C'
-    device_class: 'temperature'
-    state_class: 'measurement'
-    accuracy_decimals: 1
+  # - platform: template
+  #   name: "Pack 2 HeatMem"
+  #   id: "pack_2_heatmem"
+  #   unit_of_measurement: '°C'
+  #   device_class: 'temperature'
+  #   state_class: 'measurement'
+  #   accuracy_decimals: 1
 
-  - platform: template
-    name: "Pack 2 cycles"
-    id: "pack_2_cycles"
-    state_class: 'measurement'
-    accuracy_decimals: 0 
+  # - platform: template
+  #   name: "Pack 2 cycles"
+  #   id: "pack_2_cycles"
+  #   state_class: 'measurement'
+  #   accuracy_decimals: 0 
 
-  - platform: template
-    name: "Pack 2 charged"
-    id: "pack_2_charged"
-    unit_of_measurement: 'kWh'
-    device_class: 'energy'
-    state_class: 'total_increasing'
-    accuracy_decimals: 3
-    filters:
-      - throttle: 1s  
+  # - platform: template
+  #   name: "Pack 2 charged"
+  #   id: "pack_2_charged"
+  #   unit_of_measurement: 'kWh'
+  #   device_class: 'energy'
+  #   state_class: 'total_increasing'
+  #   accuracy_decimals: 3
+  #   filters:
+  #     - throttle: 1s  
 
-  - platform: template
-    name: "Pack 2 discharged"
-    id: "pack_2_discharged"
-    unit_of_measurement: 'kWh'
-    device_class: 'energy'
-    state_class: 'total_increasing'
-    accuracy_decimals: 3  
-    filters:
-      - throttle: 1s
+  # - platform: template
+  #   name: "Pack 2 discharged"
+  #   id: "pack_2_discharged"
+  #   unit_of_measurement: 'kWh'
+  #   device_class: 'energy'
+  #   state_class: 'total_increasing'
+  #   accuracy_decimals: 3  
+  #   filters:
+  #     - throttle: 1s
 
 ###########################################################################################################
 # Pack 2: Cell High and Lows
 ###########################################################################################################  
 
-  - platform: template
-    name: "Pack 2: Cell_high"
-    id: "pack_2_cell_high_voltage"
-    unit_of_measurement: 'V'
-    device_class: 'voltage'
-    state_class: 'measurement'
-    accuracy_decimals: 3 
+  # - platform: template
+  #   name: "Pack 2: Cell_high"
+  #   id: "pack_2_cell_high_voltage"
+  #   unit_of_measurement: 'V'
+  #   device_class: 'voltage'
+  #   state_class: 'measurement'
+  #   accuracy_decimals: 3 
 
-  - platform: template
-    name: "Pack 2: Cell_low"
-    id: "pack_2_cell_low_voltage"
-    unit_of_measurement: 'V'
-    device_class: 'voltage'
-    state_class: 'measurement'
-    accuracy_decimals: 3 
+  # - platform: template
+  #   name: "Pack 2: Cell_low"
+  #   id: "pack_2_cell_low_voltage"
+  #   unit_of_measurement: 'V'
+  #   device_class: 'voltage'
+  #   state_class: 'measurement'
+  #   accuracy_decimals: 3 
 
 ###########################################################################################################
 # Pack 2: Cell voltages
 ###########################################################################################################
 
-  - platform: template
-    name: "Pack 2: Cell_01"
-    id: "pack_2_cell_01_voltage"
-    unit_of_measurement: 'V'
-    device_class: 'voltage'
-    state_class: 'measurement'
-    accuracy_decimals: 3 
+  # - platform: template
+  #   name: "Pack 2: Cell_01"
+  #   id: "pack_2_cell_01_voltage"
+  #   unit_of_measurement: 'V'
+  #   device_class: 'voltage'
+  #   state_class: 'measurement'
+  #   accuracy_decimals: 3 
 
-  - platform: template
-    name: "Pack 2: Cell_02"
-    id: "pack_2_cell_02_voltage"
-    unit_of_measurement: 'V'
-    device_class: 'voltage'
-    state_class: 'measurement'
-    accuracy_decimals: 3 
+  # - platform: template
+  #   name: "Pack 2: Cell_02"
+  #   id: "pack_2_cell_02_voltage"
+  #   unit_of_measurement: 'V'
+  #   device_class: 'voltage'
+  #   state_class: 'measurement'
+  #   accuracy_decimals: 3 
 
-  - platform: template
-    name: "Pack 2: Cell_03"
-    id: "pack_2_cell_03_voltage"
-    unit_of_measurement: 'V'
-    device_class: 'voltage'
-    state_class: 'measurement'
-    accuracy_decimals: 3 
+  # - platform: template
+  #   name: "Pack 2: Cell_03"
+  #   id: "pack_2_cell_03_voltage"
+  #   unit_of_measurement: 'V'
+  #   device_class: 'voltage'
+  #   state_class: 'measurement'
+  #   accuracy_decimals: 3 
 
-  - platform: template
-    name: "Pack 2: Cell_04"
-    id: "pack_2_cell_04_voltage"
-    unit_of_measurement: 'V'
-    device_class: 'voltage'
-    state_class: 'measurement'
-    accuracy_decimals: 3 
+  # - platform: template
+  #   name: "Pack 2: Cell_04"
+  #   id: "pack_2_cell_04_voltage"
+  #   unit_of_measurement: 'V'
+  #   device_class: 'voltage'
+  #   state_class: 'measurement'
+  #   accuracy_decimals: 3 
 
-  - platform: template
-    name: "Pack 2: Cell_05"
-    id: "pack_2_cell_05_voltage"
-    unit_of_measurement: 'V'
-    device_class: 'voltage'
-    state_class: 'measurement'
-    accuracy_decimals: 3 
+  # - platform: template
+  #   name: "Pack 2: Cell_05"
+  #   id: "pack_2_cell_05_voltage"
+  #   unit_of_measurement: 'V'
+  #   device_class: 'voltage'
+  #   state_class: 'measurement'
+  #   accuracy_decimals: 3 
 
-  - platform: template
-    name: "Pack 2: Cell_06"
-    id: "pack_2_cell_06_voltage"
-    unit_of_measurement: 'V'
-    device_class: 'voltage'
-    state_class: 'measurement'
-    accuracy_decimals: 3 
+  # - platform: template
+  #   name: "Pack 2: Cell_06"
+  #   id: "pack_2_cell_06_voltage"
+  #   unit_of_measurement: 'V'
+  #   device_class: 'voltage'
+  #   state_class: 'measurement'
+  #   accuracy_decimals: 3 
 
-  - platform: template
-    name: "Pack 2: Cell_07"
-    id: "pack_2_cell_07_voltage"
-    unit_of_measurement: 'V'
-    device_class: 'voltage'
-    state_class: 'measurement'
-    accuracy_decimals: 3 
+  # - platform: template
+  #   name: "Pack 2: Cell_07"
+  #   id: "pack_2_cell_07_voltage"
+  #   unit_of_measurement: 'V'
+  #   device_class: 'voltage'
+  #   state_class: 'measurement'
+  #   accuracy_decimals: 3 
 
-  - platform: template
-    name: "Pack 2: Cell_08"
-    id: "pack_2_cell_08_voltage"
-    unit_of_measurement: 'V'
-    device_class: 'voltage'
-    state_class: 'measurement'
-    accuracy_decimals: 3 
+  # - platform: template
+  #   name: "Pack 2: Cell_08"
+  #   id: "pack_2_cell_08_voltage"
+  #   unit_of_measurement: 'V'
+  #   device_class: 'voltage'
+  #   state_class: 'measurement'
+  #   accuracy_decimals: 3 
 
-  - platform: template
-    name: "Pack 2: Cell_09"
-    id: "pack_2_cell_09_voltage"
-    unit_of_measurement: 'V'
-    device_class: 'voltage'
-    state_class: 'measurement'
-    accuracy_decimals: 3 
+  # - platform: template
+  #   name: "Pack 2: Cell_09"
+  #   id: "pack_2_cell_09_voltage"
+  #   unit_of_measurement: 'V'
+  #   device_class: 'voltage'
+  #   state_class: 'measurement'
+  #   accuracy_decimals: 3 
 
-  - platform: template
-    name: "Pack 2: Cell_10"
-    id: "pack_2_cell_10_voltage"
-    unit_of_measurement: 'V'
-    device_class: 'voltage'
-    state_class: 'measurement'
-    accuracy_decimals: 3 
+  # - platform: template
+  #   name: "Pack 2: Cell_10"
+  #   id: "pack_2_cell_10_voltage"
+  #   unit_of_measurement: 'V'
+  #   device_class: 'voltage'
+  #   state_class: 'measurement'
+  #   accuracy_decimals: 3 
 
-  - platform: template
-    name: "Pack 2: Cell_11"
-    id: "pack_2_cell_11_voltage"
-    unit_of_measurement: 'V'
-    device_class: 'voltage'
-    state_class: 'measurement'
-    accuracy_decimals: 3 
+  # - platform: template
+  #   name: "Pack 2: Cell_11"
+  #   id: "pack_2_cell_11_voltage"
+  #   unit_of_measurement: 'V'
+  #   device_class: 'voltage'
+  #   state_class: 'measurement'
+  #   accuracy_decimals: 3 
 
-  - platform: template
-    name: "Pack 2: Cell_12"
-    id: "pack_2_cell_12_voltage"
-    unit_of_measurement: 'V'
-    device_class: 'voltage'
-    state_class: 'measurement'
-    accuracy_decimals: 3 
+  # - platform: template
+  #   name: "Pack 2: Cell_12"
+  #   id: "pack_2_cell_12_voltage"
+  #   unit_of_measurement: 'V'
+  #   device_class: 'voltage'
+  #   state_class: 'measurement'
+  #   accuracy_decimals: 3 
 
-  - platform: template
-    name: "Pack 2: Cell_13"
-    id: "pack_2_cell_13_voltage"
-    unit_of_measurement: 'V'
-    device_class: 'voltage'
-    state_class: 'measurement'
-    accuracy_decimals: 3 
+  # - platform: template
+  #   name: "Pack 2: Cell_13"
+  #   id: "pack_2_cell_13_voltage"
+  #   unit_of_measurement: 'V'
+  #   device_class: 'voltage'
+  #   state_class: 'measurement'
+  #   accuracy_decimals: 3 
 
-  - platform: template
-    name: "Pack 2: Cell_14"
-    id: "pack_2_cell_14_voltage"
-    unit_of_measurement: 'V'
-    device_class: 'voltage'
-    state_class: 'measurement'
-    accuracy_decimals: 3 
+  # - platform: template
+  #   name: "Pack 2: Cell_14"
+  #   id: "pack_2_cell_14_voltage"
+  #   unit_of_measurement: 'V'
+  #   device_class: 'voltage'
+  #   state_class: 'measurement'
+  #   accuracy_decimals: 3 
 
-  - platform: template
-    name: "Pack 2: Cell_15"
-    id: "pack_2_cell_15_voltage"
-    unit_of_measurement: 'V'
-    device_class: 'voltage'
-    state_class: 'measurement'
-    accuracy_decimals: 3 
+  # - platform: template
+  #   name: "Pack 2: Cell_15"
+  #   id: "pack_2_cell_15_voltage"
+  #   unit_of_measurement: 'V'
+  #   device_class: 'voltage'
+  #   state_class: 'measurement'
+  #   accuracy_decimals: 3 
 
-  - platform: template
-    name: "Pack 2: Cell_16"
-    id: "pack_2_cell_16_voltage"
-    unit_of_measurement: 'V'
-    device_class: 'voltage'
-    state_class: 'measurement'
-    accuracy_decimals: 3 
+  # - platform: template
+  #   name: "Pack 2: Cell_16"
+  #   id: "pack_2_cell_16_voltage"
+  #   unit_of_measurement: 'V'
+  #   device_class: 'voltage'
+  #   state_class: 'measurement'
+  #   accuracy_decimals: 3 
 
 ###########################################################################################################
 # Pack 1 and 2: Cell High and Lows
@@ -1272,13 +1272,13 @@ text_sensor:
     name: "Pack 1: Cell Low"
     id: "pack_1_cell_l"
 
-  - platform: template
-    name: "Pack 2: Cell High"
-    id: "pack_2_cell_h"
+  # - platform: template
+  #   name: "Pack 2: Cell High"
+  #   id: "pack_2_cell_h"
 
-  - platform: template
-    name: "Pack 2: Cell Low"
-    id: "pack_2_cell_l"
+  # - platform: template
+  #   name: "Pack 2: Cell Low"
+  #   id: "pack_2_cell_l"
   
   - platform: template
     name: "Pack 1 operation mode"
@@ -1288,13 +1288,13 @@ text_sensor:
     name: "Pack 1 fault level"
     id: "pack_1_fault_level" 
 
-  - platform: template
-    name: "Pack 2 operation mode"
-    id: "pack_2_operation_mode"
+  # - platform: template
+  #   name: "Pack 2 operation mode"
+  #   id: "pack_2_operation_mode"
 
-  - platform: template
-    name: "Pack 2 fault level"
-    id: "pack_2_fault_level"
+  # - platform: template
+  #   name: "Pack 2 fault level"
+  #   id: "pack_2_fault_level"
 
 ###########################################################################################################
 # Status sensors
@@ -1519,69 +1519,69 @@ binary_sensor:
     name: "Pack 1 cell 16 balancing"
     id: "pack_1_cell_16_balancing"
 
-  - platform: template
-    name: "Pack 2 cell 01 balancing"
-    id: "pack_2_cell_1_balancing"
+  # - platform: template
+  #   name: "Pack 2 cell 01 balancing"
+  #   id: "pack_2_cell_1_balancing"
 
-  - platform: template
-    name: "Pack 2 cell 02 balancing"
-    id: "pack_2_cell_2_balancing"
+  # - platform: template
+  #   name: "Pack 2 cell 02 balancing"
+  #   id: "pack_2_cell_2_balancing"
 
-  - platform: template
-    name: "Pack 2 cell 03 balancing"
-    id: "pack_2_cell_3_balancing"
+  # - platform: template
+  #   name: "Pack 2 cell 03 balancing"
+  #   id: "pack_2_cell_3_balancing"
 
-  - platform: template
-    name: "Pack 2 cell 04 balancing"
-    id: "pack_2_cell_4_balancing"
+  # - platform: template
+  #   name: "Pack 2 cell 04 balancing"
+  #   id: "pack_2_cell_4_balancing"
 
-  - platform: template
-    name: "Pack 2 cell 05 balancing"
-    id: "pack_2_cell_5_balancing"
+  # - platform: template
+  #   name: "Pack 2 cell 05 balancing"
+  #   id: "pack_2_cell_5_balancing"
 
-  - platform: template
-    name: "Pack 2 cell 06 balancing"
-    id: "pack_2_cell_6_balancing"
+  # - platform: template
+  #   name: "Pack 2 cell 06 balancing"
+  #   id: "pack_2_cell_6_balancing"
 
-  - platform: template
-    name: "Pack 2 cell 07 balancing"
-    id: "pack_2_cell_7_balancing"
+  # - platform: template
+  #   name: "Pack 2 cell 07 balancing"
+  #   id: "pack_2_cell_7_balancing"
 
-  - platform: template
-    name: "Pack 2 cell 08 balancing"
-    id: "pack_2_cell_8_balancing"
+  # - platform: template
+  #   name: "Pack 2 cell 08 balancing"
+  #   id: "pack_2_cell_8_balancing"
 
-  - platform: template
-    name: "Pack 2 cell 09 balancing"
-    id: "pack_2_cell_9_balancing"
+  # - platform: template
+  #   name: "Pack 2 cell 09 balancing"
+  #   id: "pack_2_cell_9_balancing"
 
-  - platform: template
-    name: "Pack 2 cell 10 balancing"
-    id: "pack_2_cell_10_balancing"
+  # - platform: template
+  #   name: "Pack 2 cell 10 balancing"
+  #   id: "pack_2_cell_10_balancing"
 
-  - platform: template
-    name: "Pack 2 cell 11 balancing"
-    id: "pack_2_cell_11_balancing"
+  # - platform: template
+  #   name: "Pack 2 cell 11 balancing"
+  #   id: "pack_2_cell_11_balancing"
 
-  - platform: template
-    name: "Pack 2 cell 12 balancing"
-    id: "pack_2_cell_12_balancing"
+  # - platform: template
+  #   name: "Pack 2 cell 12 balancing"
+  #   id: "pack_2_cell_12_balancing"
 
-  - platform: template
-    name: "Pack 2 cell 13 balancing"
-    id: "pack_2_cell_13_balancing"
+  # - platform: template
+  #   name: "Pack 2 cell 13 balancing"
+  #   id: "pack_2_cell_13_balancing"
 
-  - platform: template
-    name: "Pack 2 cell 14 balancing"
-    id: "pack_2_cell_14_balancing"
+  # - platform: template
+  #   name: "Pack 2 cell 14 balancing"
+  #   id: "pack_2_cell_14_balancing"
 
-  - platform: template
-    name: "Pack 2 cell 15 balancing"
-    id: "pack_2_cell_15_balancing"
+  # - platform: template
+  #   name: "Pack 2 cell 15 balancing"
+  #   id: "pack_2_cell_15_balancing"
 
-  - platform: template
-    name: "Pack 2 cell 16 balancing"
-    id: "pack_2_cell_16_balancing"
+  # - platform: template
+  #   name: "Pack 2 cell 16 balancing"
+  #   id: "pack_2_cell_16_balancing"
 # 0x35C byte 0
   - platform: template
     name: "Charging allowed"
@@ -1624,25 +1624,39 @@ binary_sensor:
     id: "pack_1_parallel_finish"
 
 # 0x111
-  - platform: template
-    name: "Pack 2 heat mos state"
-    id: "pack_2_heat_mos_state"
+  # - platform: template
+  #   name: "Pack 2 heat mos state"
+  #   id: "pack_2_heat_mos_state"
+
+  # - platform: template
+  #   name: "Pack 2 precharge mos state"
+  #   id: "pack_2_precharge_mos_state"   
+
+  # - platform: template
+  #   name: "Pack 2 discharge mos state"
+  #   id: "pack_2_discharge_mos_state"
+
+  # - platform: template
+  #   name: "Pack 2 charge mos state"
+  #   id: "pack_2_charge_mos_state"
+
+  # - platform: template
+  #   name: "Pack 2 parallel finish"
+  #   id: "pack_2_parallel_finish"
 
   - platform: template
-    name: "Pack 2 precharge mos state"
-    id: "pack_2_precharge_mos_state"   
-
-  - platform: template
-    name: "Pack 2 discharge mos state"
-    id: "pack_2_discharge_mos_state"
-
-  - platform: template
-    name: "Pack 2 charge mos state"
-    id: "pack_2_charge_mos_state"
-
-  - platform: template
-    name: "Pack 2 parallel finish"
-    id: "pack_2_parallel_finish"
+    name: "Battery Power"
+    id: battery_power
+    unit_of_measurement: "W"
+    device_class: power
+    state_class: measurement
+    accuracy_decimals: 0
+    update_interval: 5s
+    lambda: |-
+      if (isnan(id(battery_voltage).state) || isnan(id(battery_current).state)) {
+        return {};
+      }
+      return id(battery_voltage).state * id(battery_current).state;
 
 ###########################################################################################################
 # CAN Senders
