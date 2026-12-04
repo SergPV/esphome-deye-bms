@@ -14,7 +14,9 @@ esp32:
 # Enable logging
 logger:
   baud_rate: 0 # disable UART logger
-  level: WARN
+  level: DEBUG
+  # level: WARN
+  
 
 # Enable webserver
 web_server:
