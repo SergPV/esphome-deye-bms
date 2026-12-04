@@ -1678,31 +1678,31 @@ switch:
 #     turn_off_action :
 #     - logger.log: "Switch Turned Off!"
 
-  - platform: template
-    id: "charge_discharge_on_button"
-    name: "Charge on / Discharge on"
-    device_class: switch
-    turn_on_action :
-    - logger.log: "Switch Turned On!"
-    - canbus.send:
-          data: [ 0xC0 ]
-          canbus_id: pcs_can
-          can_id: 0x35C
-    turn_off_action :
-    - logger.log: "Switch Turned Off!"
+  # - platform: template
+  #   id: "charge_discharge_on_button"
+  #   name: "Charge on / Discharge on"
+  #   device_class: switch
+  #   turn_on_action :
+  #   - logger.log: "Switch Turned On!"
+  #   - canbus.send:
+  #         data: [ 0xC0 ]
+  #         canbus_id: pcs_can
+  #         can_id: 0x35C
+  #   turn_off_action :
+  #   - logger.log: "Switch Turned Off!"
 
-  - platform: template
-    id: "charge_off_discharge_on_button"
-    name: "Charge off / Discharge on"
-    device_class: switch
-    turn_on_action :
-    - logger.log: "Switch Turned On!"
-    - canbus.send:
-          data: [ 0x40 ]
-          canbus_id: pcs_can
-          can_id: 0x35C
-    turn_off_action :
-    - logger.log: "Switch Turned Off!"
+  # - platform: template
+  #   id: "charge_off_discharge_on_button"
+  #   name: "Charge off / Discharge on"
+  #   device_class: switch
+  #   turn_on_action :
+  #   - logger.log: "Switch Turned On!"
+  #   - canbus.send:
+  #         data: [ 0x40 ]
+  #         canbus_id: pcs_can
+  #         can_id: 0x35C
+  #   turn_off_action :
+  #   - logger.log: "Switch Turned Off!"
 
 #   - platform: template
 #     id: "charge_on_button"
