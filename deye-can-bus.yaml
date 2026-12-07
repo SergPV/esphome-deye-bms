@@ -1719,24 +1719,24 @@ switch:
 #     turn_off_action :
 #     - logger.log: "Switch Turned Off!"
 
-button:
-  - platform: template
-    id: charge_discharge_on_button
-    name: "Charge on / Discharge on"
-    on_press:
-      - logger.log: "CAN 0x35C: Charge on / Discharge on"
-      - canbus.send:
-          canbus_id: pcs_can
-          can_id: 0x35C
-          data: [ 0xC0 ]
+# button:
+#   - platform: template
+#     id: charge_discharge_on_button
+#     name: "Charge on / Discharge on"
+#     on_press:
+#       - logger.log: "CAN 0x35C: Charge on / Discharge on"
+#       - canbus.send:
+#           canbus_id: pcs_can
+#           can_id: 0x35C
+#           data: [ 0xC0 ]
 
-  - platform: template
-    id: charge_off_discharge_on_button
-    name: "Charge off / Discharge on"
-    on_press:
-      - logger.log: "CAN 0x35C: Charge off / Discharge on"
-      - canbus.send:
-          canbus_id: pcs_can
-          can_id: 0x35C
-          data: [ 0x40 ]
+#   - platform: template
+#     id: charge_off_discharge_on_button
+#     name: "Charge off / Discharge on"
+#     on_press:
+#       - logger.log: "CAN 0x35C: Charge off / Discharge on"
+#       - canbus.send:
+#           canbus_id: pcs_can
+#           can_id: 0x35C
+#           data: [ 0x40 ]
   
